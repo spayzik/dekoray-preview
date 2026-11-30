@@ -1,46 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-30 21:36"><shop>
+<yml_catalog date="2026-11-30 21:56"><shop>
 <name>ДЕКОРАЙ</name><url>https://xn--80ahdrdyo.xn--p1ai/</url>
-<currencies><currency id="RUR" rate="1"/></currencies><categories><category id="1">Дерево</category><category id="2">Ткань</category><category id="3">Металл</category><category id="4">Бамбук под камень</category><category id="5">Софт-тач</category><category id="6">Гибкий камень</category><category id="7">Штукатурка</category><category id="8">Декоративные рейки</category><category id="9">Профиль и комплектующие</category></categories>
+<currencies><currency id="RUR" rate="1"/></currencies><categories><category id="1">Дерево</category><category id="2">Ткань</category><category id="3">Кожа</category><category id="4">Металл</category><category id="5">Бамбук под камень</category><category id="6">Софт-тач</category><category id="7">Гибкий камень</category><category id="8">Штукатурка</category><category id="9">Декоративные рейки</category><category id="10">Профиль и комплектующие</category></categories>
 <offers><offer id="23da9952219811ce2593" available="false">
     <name>Ясень серый</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/derevo/yasen-seryy/</url>
     <price>7000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
     <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/2026/previews/p06-r1c1.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
-    
+
   </offer>
 <offer id="91048ccac0869c1afd00" available="false">
     <name>Ясень песочный</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/derevo/yasen-pesochnyy-c807601-36/</url>
     <price>7000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/products/C807601-36.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
+    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/pdf2026-p06-r1c2/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
     <vendorCode>C807601-36</vendorCode>
   </offer>
 <offer id="b0702dbadf5b4b010076" available="false">
     <name>Орех дымчатый</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/derevo/orekh-dymchatyy/</url>
     <price>7000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
     <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/2026/previews/p06-r1c3.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
-    
+
   </offer>
 <offer id="53fbf1777dae627e8495" available="false">
     <name>Серая ёлка</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/derevo/seraya-yolka/</url>
     <price>7000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
     <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/2026/previews/p06-r2c1.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
-    
+
   </offer>
 <offer id="d0c8c0b5c691c1c9658e" available="false">
     <name>Дуб пепельный</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/derevo/dub-pepelnyy/</url>
     <price>7000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
     <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/2026/previews/p06-r2c2.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
-    
+
   </offer>
 <offer id="e436aa3719e895735c4c" available="false">
     <name>Дуб светлый</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/derevo/dub-svetlyy/</url>
     <price>7000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
     <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/2026/previews/p06-r2c3.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
-    
+
   </offer>
 <offer id="9b3de29d15503662551c" available="false">
     <name>A9009</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/derevo/a9009/</url>
-    <price>7000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
+    <price>8000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
     <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/pdf2026-p07-r1c1/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
     <vendorCode>A9009</vendorCode>
   </offer>
@@ -52,19 +52,19 @@
   </offer>
 <offer id="aba6ad28159fe6530c6b" available="false">
     <name>A9014</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/derevo/a9014/</url>
-    <price>7000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
+    <price>8000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
     <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/pdf2026-p07-r1c3/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
     <vendorCode>A9014</vendorCode>
   </offer>
 <offer id="bc7e4b6a30a1650476c9" available="false">
     <name>8326-S</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/derevo/8326-s/</url>
-    <price>7000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
+    <price>8000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
     <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/pdf2026-p07-r2c1/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
     <vendorCode>8326-S</vendorCode>
   </offer>
 <offer id="3ebe21b191b33fbd9143" available="false">
     <name>8313-S</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/derevo/8313-s/</url>
-    <price>7000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
+    <price>8000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
     <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/pdf2026-p07-r2c2/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
     <vendorCode>8313-S</vendorCode>
   </offer>
@@ -117,9 +117,9 @@
     <vendorCode>8111-P</vendorCode>
   </offer>
 <offer id="aea84fcd36c145400970" available="false">
-    <name>8021-P</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/tkan/8021-p/</url>
-    <price>8000</price><currencyId>RUR</currencyId><categoryId>2</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/2026/previews/p11-r1c2.webp</picture><description>Декоративная панель с тканевой фактурой для интерьерного оформления.</description>
+    <name>8021-P</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/kozha/8021-p/</url>
+    <price>8000</price><currencyId>RUR</currencyId><categoryId>3</categoryId>
+    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/pdf2026-p11-r1c2/sample-2026-11.webp</picture><description>Декоративная стеновая панель. Фактура: Белая кожа.</description>
     <vendorCode>8021-P</vendorCode>
   </offer>
 <offer id="aab9af78c437b7f7650a" available="false">
@@ -130,145 +130,235 @@
   </offer>
 <offer id="e04b505fa58718d09f24" available="false">
     <name>JSPJ-5012</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/metall/jspj-5012/</url>
-    <price>8000</price><currencyId>RUR</currencyId><categoryId>3</categoryId>
+    <price>8000</price><currencyId>RUR</currencyId><categoryId>4</categoryId>
     <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/2026/previews/p13-r1c1.webp</picture><description>Декоративная стеновая панель с металлической фактурой.</description>
     <vendorCode>JSPJ-5012</vendorCode>
   </offer>
 <offer id="c712271038a772170342" available="false">
     <name>JSPJ-6043</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/metall/jspj-6043/</url>
-    <price>8000</price><currencyId>RUR</currencyId><categoryId>3</categoryId>
+    <price>8000</price><currencyId>RUR</currencyId><categoryId>4</categoryId>
     <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/2026/previews/p13-r1c2.webp</picture><description>Декоративная стеновая панель с металлической фактурой.</description>
     <vendorCode>JSPJ-6043</vendorCode>
   </offer>
 <offer id="4eafd91a4b6f46a057c4" available="false">
     <name>JSPJ-5014</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/metall/jspj-5014/</url>
-    <price>8000</price><currencyId>RUR</currencyId><categoryId>3</categoryId>
+    <price>8000</price><currencyId>RUR</currencyId><categoryId>4</categoryId>
     <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/2026/previews/p13-r2c1.webp</picture><description>Декоративная стеновая панель с металлической фактурой.</description>
     <vendorCode>JSPJ-5014</vendorCode>
   </offer>
 <offer id="0c1bf865321ce0dd5e5e" available="false">
     <name>8425-P</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/bambuk-pod-kamen/8425-p/</url>
-    <price>8000</price><currencyId>RUR</currencyId><categoryId>4</categoryId>
+    <price>8000</price><currencyId>RUR</currencyId><categoryId>5</categoryId>
     <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/2026/previews/p15-r1c1.webp</picture><description>Стеновая панель с фактурой камня для декоративной отделки интерьера.</description>
     <vendorCode>8425-P</vendorCode>
   </offer>
 <offer id="386a9b62145520a790c0" available="false">
     <name>8418-P</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/bambuk-pod-kamen/8418-p/</url>
-    <price>8000</price><currencyId>RUR</currencyId><categoryId>4</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/2026/previews/p15-r1c2.webp</picture><description>Стеновая панель с фактурой камня для декоративной отделки интерьера.</description>
+    <price>8000</price><currencyId>RUR</currencyId><categoryId>5</categoryId>
+    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/pdf2026-p15-r1c2/sample-2026-11.webp</picture><description>Стеновая панель с фактурой камня для декоративной отделки интерьера.</description>
     <vendorCode>8418-P</vendorCode>
   </offer>
 <offer id="ca8864c54e0cccede7e5" available="false">
     <name>Песочный</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/soft-tach/pesochnyy-007-2/</url>
-    <price>8000</price><currencyId>RUR</currencyId><categoryId>5</categoryId>
+    <price>8000</price><currencyId>RUR</currencyId><categoryId>6</categoryId>
     <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/2026/previews/p17-r1c1.webp</picture><description>Декоративная панель коллекции «Софт-тач» для интерьерного оформления.</description>
     <vendorCode>007-2</vendorCode>
   </offer>
 <offer id="b18f294f0272e132f5f6" available="false">
     <name>Карамель</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/soft-tach/karamel-6011-2/</url>
-    <price>8000</price><currencyId>RUR</currencyId><categoryId>5</categoryId>
+    <price>8000</price><currencyId>RUR</currencyId><categoryId>6</categoryId>
     <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/products/6011-2.webp</picture><description>Декоративная панель коллекции «Софт-тач» для интерьерного оформления.</description>
     <vendorCode>6011-2</vendorCode>
   </offer>
 <offer id="18ee710811a3e4e56b59" available="false">
     <name>YSY26107</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/gibkiy-kamen/ysy26107/</url>
-    <price>9000</price><currencyId>RUR</currencyId><categoryId>6</categoryId>
+    <price>9000</price><currencyId>RUR</currencyId><categoryId>7</categoryId>
     <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/pdf2026-p19-r1c1/sample-2026-11.webp</picture><description>Гибкий камень с выразительной фактурой для декоративных интерьерных решений.</description>
     <vendorCode>YSY26107</vendorCode>
   </offer>
 <offer id="e2c159b39da2600dff14" available="false">
     <name>SY26128</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/gibkiy-kamen/sy26128/</url>
-    <price>9000</price><currencyId>RUR</currencyId><categoryId>6</categoryId>
+    <price>9000</price><currencyId>RUR</currencyId><categoryId>7</categoryId>
     <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/2026/previews/p19-r1c2.webp</picture><description>Гибкий камень с выразительной фактурой для декоративных интерьерных решений.</description>
     <vendorCode>SY26128</vendorCode>
   </offer>
 <offer id="71c50ac9ce286c27e404" available="false">
     <name>SY26138</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/gibkiy-kamen/sy26138/</url>
-    <price>9000</price><currencyId>RUR</currencyId><categoryId>6</categoryId>
+    <price>9000</price><currencyId>RUR</currencyId><categoryId>7</categoryId>
     <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/2026/previews/p19-r2c1.webp</picture><description>Гибкий камень с выразительной фактурой для декоративных интерьерных решений.</description>
     <vendorCode>SY26138</vendorCode>
   </offer>
 <offer id="fbaa8bd18ce013a88f51" available="false">
     <name>SY26135</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/gibkiy-kamen/sy26135/</url>
-    <price>9000</price><currencyId>RUR</currencyId><categoryId>6</categoryId>
+    <price>9000</price><currencyId>RUR</currencyId><categoryId>7</categoryId>
     <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/2026/previews/p19-r2c2.webp</picture><description>Гибкий камень с выразительной фактурой для декоративных интерьерных решений.</description>
     <vendorCode>SY26135</vendorCode>
   </offer>
 <offer id="a47b8b92a40301631d58" available="false">
     <name>Венецианская, песок</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/shtukaturka/venetsianskaya-pesok-3204-254/</url>
-    <price>6000</price><currencyId>RUR</currencyId><categoryId>7</categoryId>
+    <price>6000</price><currencyId>RUR</currencyId><categoryId>8</categoryId>
     <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/2026/previews/p21-r1c1.webp</picture><description>Декоративная панель с фактурой штукатурки для интерьерного оформления.</description>
     <vendorCode>3204-254</vendorCode>
   </offer>
 <offer id="bb3648dd971f17e54692" available="false">
     <name>Венецианская, шампань</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/shtukaturka/venetsianskaya-shampan-3203-254/</url>
-    <price>6000</price><currencyId>RUR</currencyId><categoryId>7</categoryId>
+    <price>6000</price><currencyId>RUR</currencyId><categoryId>8</categoryId>
     <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/2026/previews/p21-r1c2.webp</picture><description>Декоративная панель с фактурой штукатурки для интерьерного оформления.</description>
     <vendorCode>3203-254</vendorCode>
   </offer>
 <offer id="406151beac72200c06e7" available="false">
     <name>Рейка, фактура ткань</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/reyki/reyka-faktura-tkan-6652-71/</url>
-    <price>1500</price><currencyId>RUR</currencyId><categoryId>8</categoryId>
+    <price>1500</price><currencyId>RUR</currencyId><categoryId>9</categoryId>
     <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/products/6652-71.webp</picture><description>Декоративная рейка для интерьерных композиций.</description>
     <vendorCode>6652-71</vendorCode>
   </offer>
 <offer id="0cf0fc5931bb6965523e" available="false">
     <name>Рейка, металлик</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/reyki/reyka-metallik-009-a229/</url>
-    <price>1500</price><currencyId>RUR</currencyId><categoryId>8</categoryId>
+    <price>1500</price><currencyId>RUR</currencyId><categoryId>9</categoryId>
     <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/products/009-A229.webp</picture><description>Декоративная рейка для интерьерных композиций.</description>
     <vendorCode>009-A229</vendorCode>
   </offer>
 <offer id="df58458fb3bee06a5dd5" available="false">
     <name>Венецианская штукатурка</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/reyki/venetsianskaya-shtukaturka/</url>
-    <price>1500</price><currencyId>RUR</currencyId><categoryId>8</categoryId>
+    <price>1500</price><currencyId>RUR</currencyId><categoryId>9</categoryId>
     <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/2026/previews/p23-r2c1.webp</picture><description>Рейка, штукатурка золото</description>
-    
+
   </offer>
 <offer id="ed7e59f5fa805083b808" available="false">
     <name>Н-профиль — бронза</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/profili/n-profil-bronza/</url>
-    <price>600</price><currencyId>RUR</currencyId><categoryId>9</categoryId>
+    <price>600</price><currencyId>RUR</currencyId><categoryId>10</categoryId>
     <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/2026/previews/p25-r1c1.webp</picture><description>Соединительный - бронза</description>
-    
+
   </offer>
 <offer id="7894619ff477e70136a3" available="false">
     <name>Н-профиль — золото</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/profili/n-profil-zoloto/</url>
-    <price>600</price><currencyId>RUR</currencyId><categoryId>9</categoryId>
+    <price>600</price><currencyId>RUR</currencyId><categoryId>10</categoryId>
     <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/2026/previews/p25-r1c2.webp</picture><description>Соединительный - золото</description>
-    
+
   </offer>
 <offer id="87c4bca3268717892ee1" available="false">
     <name>Н-профиль — серебро</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/profili/n-profil-serebro/</url>
-    <price>600</price><currencyId>RUR</currencyId><categoryId>9</categoryId>
+    <price>600</price><currencyId>RUR</currencyId><categoryId>10</categoryId>
     <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/2026/previews/p25-r2c1.webp</picture><description>Соединительный - серебро</description>
-    
+
   </offer>
 <offer id="3b920768a335a1ccd385" available="false">
     <name>Н-профиль — шампань</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/profili/n-profil-shampan/</url>
-    <price>600</price><currencyId>RUR</currencyId><categoryId>9</categoryId>
+    <price>600</price><currencyId>RUR</currencyId><categoryId>10</categoryId>
     <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/2026/previews/p25-r2c2.webp</picture><description>Соединительный - шампань</description>
-    
+
   </offer>
 <offer id="74ebc43fd1cab426c9ea" available="false">
     <name>Н-профиль — чёрный</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/profili/n-profil-chyornyy/</url>
-    <price>600</price><currencyId>RUR</currencyId><categoryId>9</categoryId>
+    <price>600</price><currencyId>RUR</currencyId><categoryId>10</categoryId>
     <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/2026/previews/p26-r1c1.webp</picture><description>Соединительный - чёрный</description>
-    
+
   </offer>
 <offer id="4352ea3e884be9ac62c5" available="false">
     <name>Угол внутренний</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/profili/ugol-vnutrenniy/</url>
-    <price>600</price><currencyId>RUR</currencyId><categoryId>9</categoryId>
+    <price>600</price><currencyId>RUR</currencyId><categoryId>10</categoryId>
     <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/2026/previews/p26-r1c2.webp</picture><description>Профиль из алюминия для декоративного оформления панелей.</description>
-    
+
   </offer>
 <offer id="eb0183550614906bf446" available="false">
     <name>Угол наружный</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/profili/ugol-naruzhnyy/</url>
-    <price>600</price><currencyId>RUR</currencyId><categoryId>9</categoryId>
+    <price>600</price><currencyId>RUR</currencyId><categoryId>10</categoryId>
     <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/2026/previews/p26-r2c1.webp</picture><description>Профиль из алюминия для декоративного оформления панелей.</description>
-    
+
   </offer>
 <offer id="06d36c3ebfcc4a15f959" available="false">
     <name>П-профиль</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/profili/p-profil/</url>
-    <price>600</price><currencyId>RUR</currencyId><categoryId>9</categoryId>
+    <price>600</price><currencyId>RUR</currencyId><categoryId>10</categoryId>
     <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/2026/previews/p26-r2c2.webp</picture><description>Профиль из алюминия для декоративного оформления панелей.</description>
-    
+
+  </offer>
+<offer id="013db2fd0ede36b6e137" available="false">
+    <name>8302-S</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/soft-tach/8302-s/</url>
+    <price>8000</price><currencyId>RUR</currencyId><categoryId>6</categoryId>
+    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-013db2fd0ede36b6e137/sample-2026-11.webp</picture><description>Декоративная панель коллекции «Софт-тач» для интерьерного оформления.</description>
+    <vendorCode>8302-S</vendorCode>
+  </offer>
+<offer id="832a850676945923ea0f" available="false">
+    <name>Светлая кожаная фактура</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/kozha/svetlaya-kozhanaya-faktura-8413-s/</url>
+    <price>8000</price><currencyId>RUR</currencyId><categoryId>3</categoryId>
+    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-832a850676945923ea0f/sample-2026-11.webp</picture><description>Декоративная стеновая панель. Фактура: Светлая кожаная фактура.</description>
+    <vendorCode>8413-S</vendorCode>
+  </offer>
+<offer id="ad9fce57602f580dd37a" available="false">
+    <name>Водная рябь</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/metall/vodnaya-ryab-jspj4080/</url>
+    <price>8000</price><currencyId>RUR</currencyId><categoryId>4</categoryId>
+    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-ad9fce57602f580dd37a/sample-2026-11.webp</picture><description>Декоративная стеновая панель. Фактура: Водная рябь.</description>
+    <vendorCode>JSPJ4080</vendorCode>
+  </offer>
+<offer id="87f5cc2fdfbb5fad3051" available="false">
+    <name>SY26125</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/gibkiy-kamen/sy26125/</url>
+    <price>9000</price><currencyId>RUR</currencyId><categoryId>7</categoryId>
+    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-87f5cc2fdfbb5fad3051/sample-2026-11.webp</picture><description>Гибкий камень с выразительной фактурой для декоративных интерьерных решений.</description>
+    <vendorCode>SY26125</vendorCode>
+  </offer>
+<offer id="73c5fb12bb0b75de0192" available="false">
+    <name>SY26120</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/gibkiy-kamen/sy26120/</url>
+    <price>9000</price><currencyId>RUR</currencyId><categoryId>7</categoryId>
+    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-73c5fb12bb0b75de0192/sample-2026-11.webp</picture><description>Гибкий камень с выразительной фактурой для декоративных интерьерных решений.</description>
+    <vendorCode>SY26120</vendorCode>
+  </offer>
+<offer id="f0260aaa6cd22eb52e56" available="false">
+    <name>Серое дерево</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/derevo/seroe-derevo/</url>
+    <price>7000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
+    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-f0260aaa6cd22eb52e56/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
+
+  </offer>
+<offer id="701d83d34f25cc144238" available="false">
+    <name>001-А235</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/shtukaturka/001-a235/</url>
+    <price>7000</price><currencyId>RUR</currencyId><categoryId>8</categoryId>
+    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-701d83d34f25cc144238/sample-2026-11.webp</picture><description>Декоративная панель с фактурой штукатурки для интерьерного оформления.</description>
+    <vendorCode>001-А235</vendorCode>
+  </offer>
+<offer id="86867282c7e543cb29b9" available="false">
+    <name>JGFG-022</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/soft-tach/jgfg-022/</url>
+    <price>7000</price><currencyId>RUR</currencyId><categoryId>6</categoryId>
+    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-86867282c7e543cb29b9/sample-2026-11.webp</picture><description>Декоративная панель коллекции «Софт-тач» для интерьерного оформления.</description>
+    <vendorCode>JGFG-022</vendorCode>
+  </offer>
+<offer id="95b1c64f888ce4d78bb3" available="false">
+    <name>002-А235</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/shtukaturka/002-a235/</url>
+    <price>7000</price><currencyId>RUR</currencyId><categoryId>8</categoryId>
+    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-95b1c64f888ce4d78bb3/sample-2026-11.webp</picture><description>Декоративная панель с фактурой штукатурки для интерьерного оформления.</description>
+    <vendorCode>002-А235</vendorCode>
+  </offer>
+<offer id="55d1c0abea24d894bc2a" available="false">
+    <name>8175-12Y72</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/derevo/8175-12y72/</url>
+    <price>7000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
+    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-55d1c0abea24d894bc2a/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
+    <vendorCode>8175-12Y72</vendorCode>
+  </offer>
+<offer id="466f43cfe30ecf97139b" available="false">
+    <name>666-04</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/derevo/666-04/</url>
+    <price>7000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
+    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-466f43cfe30ecf97139b/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
+    <vendorCode>666-04</vendorCode>
+  </offer>
+<offer id="96bfce63ecba91e5c418" available="false">
+    <name>8163-11Y72</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/derevo/8163-11y72/</url>
+    <price>7000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
+    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-96bfce63ecba91e5c418/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
+    <vendorCode>8163-11Y72</vendorCode>
+  </offer>
+<offer id="4a38b7980fe27d51b20e" available="false">
+    <name>CFGM010</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/derevo/cfgm010/</url>
+    <price>7000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
+    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-4a38b7980fe27d51b20e/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
+    <vendorCode>CFGM010</vendorCode>
+  </offer>
+<offer id="63ddf98fa1cd8389458a" available="false">
+    <name>2311-309</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/derevo/2311-309/</url>
+    <price>7000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
+    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-63ddf98fa1cd8389458a/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
+    <vendorCode>2311-309</vendorCode>
+  </offer>
+<offer id="60b6a0adc8e630b6e6ba" available="false">
+    <name>2309-309</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/derevo/2309-309/</url>
+    <price>7000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
+    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-60b6a0adc8e630b6e6ba/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
+    <vendorCode>2309-309</vendorCode>
   </offer></offers></shop></yml_catalog>
