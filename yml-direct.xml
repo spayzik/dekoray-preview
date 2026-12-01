@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-30 21:56"><shop>
+<yml_catalog date="2026-12-01 09:36"><shop>
 <name>ДЕКОРАЙ</name><url>https://xn--80ahdrdyo.xn--p1ai/</url>
 <currencies><currency id="RUR" rate="1"/></currencies><categories><category id="1">Дерево</category><category id="2">Ткань</category><category id="3">Кожа</category><category id="4">Металл</category><category id="5">Бамбук под камень</category><category id="6">Софт-тач</category><category id="7">Гибкий камень</category><category id="8">Штукатурка</category><category id="9">Декоративные рейки</category><category id="10">Профиль и комплектующие</category></categories>
 <offers><offer id="23da9952219811ce2593" available="false">
@@ -166,8 +166,8 @@
   </offer>
 <offer id="b18f294f0272e132f5f6" available="false">
     <name>Карамель</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/soft-tach/karamel-6011-2/</url>
-    <price>8000</price><currencyId>RUR</currencyId><categoryId>6</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/products/6011-2.webp</picture><description>Декоративная панель коллекции «Софт-тач» для интерьерного оформления.</description>
+    <price>7000</price><currencyId>RUR</currencyId><categoryId>6</categoryId>
+    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/pdf2026-p17-r1c2/sample-2026-11.webp</picture><description>Декоративная панель коллекции «Софт-тач» для интерьерного оформления.</description>
     <vendorCode>6011-2</vendorCode>
   </offer>
 <offer id="18ee710811a3e4e56b59" available="false">
@@ -361,4 +361,46 @@
     <price>7000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
     <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-60b6a0adc8e630b6e6ba/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
     <vendorCode>2309-309</vendorCode>
+  </offer>
+<offer id="97d6f493f1c51ce958b4" available="false">
+    <name>62505</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/shtukaturka/62505/</url>
+    <price>7000</price><currencyId>RUR</currencyId><categoryId>8</categoryId>
+    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-97d6f493f1c51ce958b4/sample-2026-11.webp</picture><description>Декоративная панель с фактурой штукатурки для интерьерного оформления.</description>
+    <vendorCode>62505</vendorCode>
+  </offer>
+<offer id="517f7be2b0eb24bceb45" available="false">
+    <name>686-12</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/soft-tach/686-12/</url>
+    <price>7000</price><currencyId>RUR</currencyId><categoryId>6</categoryId>
+    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-517f7be2b0eb24bceb45/sample-2026-11.webp</picture><description>Декоративная панель коллекции «Софт-тач» для интерьерного оформления.</description>
+    <vendorCode>686-12</vendorCode>
+  </offer>
+<offer id="14e12e17e9a979fd7343" available="false">
+    <name>8892-5</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/derevo/8892-5/</url>
+    <price>7000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
+    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-14e12e17e9a979fd7343/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
+    <vendorCode>8892-5</vendorCode>
+  </offer>
+<offer id="d2f03429a5e9b891a74e" available="false">
+    <name>8891-5</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/derevo/8891-5/</url>
+    <price>7000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
+    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-d2f03429a5e9b891a74e/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
+    <vendorCode>8891-5</vendorCode>
+  </offer>
+<offer id="cdca41779c6d091d0ac9" available="false">
+    <name>962-1</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/tkan/962-1/</url>
+    <price>7000</price><currencyId>RUR</currencyId><categoryId>2</categoryId>
+    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-cdca41779c6d091d0ac9/sample-2026-11.webp</picture><description>Декоративная панель с тканевой фактурой для интерьерного оформления.</description>
+    <vendorCode>962-1</vendorCode>
+  </offer>
+<offer id="42133dabe726c5db1d9d" available="false">
+    <name>8309-W</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/tkan/8309-w/</url>
+    <price>7000</price><currencyId>RUR</currencyId><categoryId>2</categoryId>
+    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-42133dabe726c5db1d9d/sample-2026-11.webp</picture><description>Декоративная панель с тканевой фактурой для интерьерного оформления.</description>
+    <vendorCode>8309-W</vendorCode>
+  </offer>
+<offer id="bbdb5f1af6fc2b9d2b7c" available="false">
+    <name>SY26123</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/gibkiy-kamen/sy26123/</url>
+    <price>9000</price><currencyId>RUR</currencyId><categoryId>7</categoryId>
+    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-bbdb5f1af6fc2b9d2b7c/sample-2026-11.webp</picture><description>Гибкий камень с выразительной фактурой для декоративных интерьерных решений.</description>
+    <vendorCode>SY26123</vendorCode>
   </offer></offers></shop></yml_catalog>
