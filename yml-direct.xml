@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-01 17:08"><shop>
+<yml_catalog date="2026-12-01 17:16"><shop>
 <name>ДЕКОРАЙ</name><url>https://spayzik.github.io/dekoray-preview/</url>
 <currencies><currency id="RUR" rate="1"/></currencies><categories><category id="1">Дерево</category><category id="2">Ткань</category><category id="3">Кожа</category><category id="4">Металл</category><category id="5">Бамбук под камень</category><category id="6">Софт-тач</category><category id="7">Гибкий камень</category><category id="8">Штукатурка</category><category id="9">Декоративные рейки</category><category id="10">Профиль и комплектующие</category></categories>
 <offers><offer id="91048ccac0869c1afd00" available="false">
@@ -75,7 +75,7 @@
     <vendorCode>8418-P</vendorCode>
   </offer>
 <offer id="b18f294f0272e132f5f6" available="false">
-    <name>Карамель</name><url>https://spayzik.github.io/dekoray-preview/catalog/soft-tach/karamel-6011-2/</url>
+    <name>Карамель</name><url>https://spayzik.github.io/dekoray-preview/catalog/soft-touch/karamel-6011-2/</url>
     <price>7000</price><currencyId>RUR</currencyId><categoryId>6</categoryId>
     <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/pdf2026-p17-r1c2/sample-2026-11.webp</picture><description>Декоративная панель коллекции «Софт-тач» для интерьерного оформления.</description>
     <vendorCode>6011-2</vendorCode>
@@ -153,7 +153,7 @@
 
   </offer>
 <offer id="013db2fd0ede36b6e137" available="false">
-    <name>8302-S</name><url>https://spayzik.github.io/dekoray-preview/catalog/soft-tach/8302-s/</url>
+    <name>8302-S</name><url>https://spayzik.github.io/dekoray-preview/catalog/soft-touch/8302-s/</url>
     <price>8000</price><currencyId>RUR</currencyId><categoryId>6</categoryId>
     <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/catalog-013db2fd0ede36b6e137/sample-2026-11.webp</picture><description>Декоративная панель коллекции «Софт-тач» для интерьерного оформления.</description>
     <vendorCode>8302-S</vendorCode>
@@ -195,7 +195,7 @@
     <vendorCode>001-А235</vendorCode>
   </offer>
 <offer id="86867282c7e543cb29b9" available="false">
-    <name>JGFG-022</name><url>https://spayzik.github.io/dekoray-preview/catalog/soft-tach/jgfg-022/</url>
+    <name>JGFG-022</name><url>https://spayzik.github.io/dekoray-preview/catalog/soft-touch/jgfg-022/</url>
     <price>7000</price><currencyId>RUR</currencyId><categoryId>6</categoryId>
     <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/catalog-86867282c7e543cb29b9/sample-2026-11.webp</picture><description>Декоративная панель коллекции «Софт-тач» для интерьерного оформления.</description>
     <vendorCode>JGFG-022</vendorCode>
@@ -249,7 +249,7 @@
     <vendorCode>62505</vendorCode>
   </offer>
 <offer id="517f7be2b0eb24bceb45" available="false">
-    <name>686-12</name><url>https://spayzik.github.io/dekoray-preview/catalog/soft-tach/686-12/</url>
+    <name>686-12</name><url>https://spayzik.github.io/dekoray-preview/catalog/soft-touch/686-12/</url>
     <price>7000</price><currencyId>RUR</currencyId><categoryId>6</categoryId>
     <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/catalog-517f7be2b0eb24bceb45/sample-2026-11.webp</picture><description>Декоративная панель коллекции «Софт-тач» для интерьерного оформления.</description>
     <vendorCode>686-12</vendorCode>
