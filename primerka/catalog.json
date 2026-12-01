@@ -1,0 +1,541 @@
+{
+ "phone": "79774760888",
+ "sheet_mm": [
+  1200,
+  3000
+ ],
+ "textures": [
+  {
+   "id": "t01",
+   "photo_no": 1,
+   "article": null,
+   "name": "Орех тёплый",
+   "category": "wood",
+   "gloss": false,
+   "price_sheet": null,
+   "file": "textures/t01.jpg"
+  },
+  {
+   "id": "t02",
+   "photo_no": 2,
+   "article": null,
+   "name": "Венге",
+   "category": "wood",
+   "gloss": false,
+   "price_sheet": null,
+   "file": "textures/t02.jpg"
+  },
+  {
+   "id": "t03",
+   "photo_no": 3,
+   "article": null,
+   "name": "Тик медовый",
+   "category": "wood",
+   "gloss": false,
+   "price_sheet": null,
+   "file": "textures/t03.jpg"
+  },
+  {
+   "id": "t04",
+   "photo_no": 4,
+   "article": null,
+   "name": "Серебристый текстиль",
+   "category": "fabric",
+   "gloss": false,
+   "price_sheet": null,
+   "file": "textures/t04.jpg"
+  },
+  {
+   "id": "t05",
+   "photo_no": 5,
+   "article": null,
+   "name": "Графит матовый",
+   "category": "plain",
+   "gloss": false,
+   "price_sheet": null,
+   "file": "textures/t05.jpg"
+  },
+  {
+   "id": "t06",
+   "photo_no": 6,
+   "article": null,
+   "name": "Ёлочка, орех",
+   "category": "wood",
+   "gloss": false,
+   "price_sheet": null,
+   "file": "textures/t06.jpg"
+  },
+  {
+   "id": "t07",
+   "photo_no": 7,
+   "article": null,
+   "name": "Дуб золотистый",
+   "category": "wood",
+   "gloss": false,
+   "price_sheet": null,
+   "file": "textures/t07.jpg"
+  },
+  {
+   "id": "t08",
+   "photo_no": 8,
+   "article": null,
+   "name": "Красное дерево",
+   "category": "wood",
+   "gloss": false,
+   "price_sheet": null,
+   "file": "textures/t08.jpg"
+  },
+  {
+   "id": "t09",
+   "photo_no": 9,
+   "article": null,
+   "name": "Серебро «облака»",
+   "category": "metal",
+   "gloss": true,
+   "price_sheet": null,
+   "file": "textures/t09.jpg"
+  },
+  {
+   "id": "t10",
+   "photo_no": 10,
+   "article": null,
+   "name": "Белый лён",
+   "category": "fabric",
+   "gloss": false,
+   "price_sheet": null,
+   "file": "textures/t10.jpg"
+  },
+  {
+   "id": "t11",
+   "photo_no": 11,
+   "article": null,
+   "name": "Мокко",
+   "category": "plain",
+   "gloss": false,
+   "price_sheet": null,
+   "file": "textures/t11.jpg"
+  },
+  {
+   "id": "t12",
+   "photo_no": 12,
+   "article": null,
+   "name": "Шампань, рельеф",
+   "category": "fabric",
+   "gloss": false,
+   "price_sheet": null,
+   "file": "textures/t12.jpg"
+  },
+  {
+   "id": "t13",
+   "photo_no": 13,
+   "article": null,
+   "name": "Бежевый текстиль",
+   "category": "fabric",
+   "gloss": false,
+   "price_sheet": null,
+   "file": "textures/t13.jpg"
+  },
+  {
+   "id": "t14",
+   "photo_no": 14,
+   "article": null,
+   "name": "Светло-серый лён",
+   "category": "fabric",
+   "gloss": false,
+   "price_sheet": null,
+   "file": "textures/t14.jpg"
+  },
+  {
+   "id": "t15",
+   "photo_no": 15,
+   "article": null,
+   "name": "Тауп, мелкая полоса",
+   "category": "fabric",
+   "gloss": false,
+   "price_sheet": null,
+   "file": "textures/t15.jpg"
+  },
+  {
+   "id": "t16",
+   "photo_no": 16,
+   "article": null,
+   "name": "Греж",
+   "category": "plain",
+   "gloss": false,
+   "price_sheet": null,
+   "file": "textures/t16.jpg"
+  },
+  {
+   "id": "t17",
+   "photo_no": 17,
+   "article": null,
+   "name": "Синяя ткань",
+   "category": "fabric",
+   "gloss": false,
+   "price_sheet": null,
+   "file": "textures/t17.jpg"
+  },
+  {
+   "id": "t18",
+   "photo_no": 18,
+   "article": null,
+   "name": "Светлый бук",
+   "category": "wood",
+   "gloss": false,
+   "price_sheet": null,
+   "file": "textures/t18.jpg"
+  },
+  {
+   "id": "t19",
+   "photo_no": 19,
+   "article": null,
+   "name": "Махагон тёмный",
+   "category": "wood",
+   "gloss": false,
+   "price_sheet": null,
+   "file": "textures/t19.jpg"
+  },
+  {
+   "id": "t20",
+   "photo_no": 20,
+   "article": null,
+   "name": "Жемчужный",
+   "category": "plain",
+   "gloss": true,
+   "price_sheet": null,
+   "file": "textures/t20.jpg"
+  },
+  {
+   "id": "t21",
+   "photo_no": 21,
+   "article": null,
+   "name": "Белое серебро",
+   "category": "metal",
+   "gloss": true,
+   "price_sheet": null,
+   "file": "textures/t21.jpg"
+  },
+  {
+   "id": "t22",
+   "photo_no": 22,
+   "article": null,
+   "name": "Песочный перламутр",
+   "category": "plaster",
+   "gloss": true,
+   "price_sheet": null,
+   "file": "textures/t22.jpg"
+  },
+  {
+   "id": "t23",
+   "photo_no": 23,
+   "article": null,
+   "name": "Светло-серый мат",
+   "category": "plain",
+   "gloss": false,
+   "price_sheet": null,
+   "file": "textures/t23.jpg"
+  },
+  {
+   "id": "t24",
+   "photo_no": 24,
+   "article": null,
+   "name": "Металл, чеканка",
+   "category": "metal",
+   "gloss": true,
+   "price_sheet": null,
+   "file": "textures/t24.jpg"
+  },
+  {
+   "id": "t25",
+   "photo_no": 25,
+   "article": null,
+   "name": "Дуб серый",
+   "category": "wood",
+   "gloss": false,
+   "price_sheet": null,
+   "file": "textures/t25.jpg"
+  },
+  {
+   "id": "t26",
+   "photo_no": 26,
+   "article": null,
+   "name": "Камень графит",
+   "category": "stone",
+   "gloss": false,
+   "price_sheet": null,
+   "file": "textures/t26.jpg"
+  },
+  {
+   "id": "t27",
+   "photo_no": 27,
+   "article": null,
+   "name": "Серебро матовое",
+   "category": "metal",
+   "gloss": true,
+   "price_sheet": null,
+   "file": "textures/t27.jpg"
+  },
+  {
+   "id": "t28",
+   "photo_no": 28,
+   "article": null,
+   "name": "Шоколадный дуб",
+   "category": "wood",
+   "gloss": false,
+   "price_sheet": null,
+   "file": "textures/t28.jpg"
+  },
+  {
+   "id": "t29",
+   "photo_no": 29,
+   "article": null,
+   "name": "Лён бежево-серый",
+   "category": "fabric",
+   "gloss": false,
+   "price_sheet": null,
+   "file": "textures/t29.jpg"
+  },
+  {
+   "id": "t30",
+   "photo_no": 30,
+   "article": null,
+   "name": "Белый глянец",
+   "category": "metal",
+   "gloss": true,
+   "price_sheet": null,
+   "file": "textures/t30.jpg"
+  },
+  {
+   "id": "t31",
+   "photo_no": 31,
+   "article": null,
+   "name": "Белая штукатурка",
+   "category": "plaster",
+   "gloss": false,
+   "price_sheet": null,
+   "file": "textures/t31.jpg"
+  },
+  {
+   "id": "t32",
+   "photo_no": 32,
+   "article": null,
+   "name": "Песчаник",
+   "category": "stone",
+   "gloss": false,
+   "price_sheet": null,
+   "file": "textures/t32.jpg"
+  },
+  {
+   "id": "t33",
+   "photo_no": 33,
+   "article": null,
+   "name": "Ясень серый",
+   "category": "wood",
+   "gloss": false,
+   "price_sheet": null,
+   "file": "textures/t33.jpg"
+  },
+  {
+   "id": "t34",
+   "photo_no": 34,
+   "article": null,
+   "name": "Микроцемент серый",
+   "category": "stone",
+   "gloss": false,
+   "price_sheet": null,
+   "file": "textures/t34.jpg"
+  },
+  {
+   "id": "t35",
+   "photo_no": 35,
+   "article": null,
+   "name": "Золото брашированное",
+   "category": "metal",
+   "gloss": true,
+   "price_sheet": null,
+   "file": "textures/t35.jpg"
+  },
+  {
+   "id": "t36",
+   "photo_no": 36,
+   "article": null,
+   "name": "Кремовый",
+   "category": "plain",
+   "gloss": false,
+   "price_sheet": null,
+   "file": "textures/t36.jpg"
+  },
+  {
+   "id": "t37",
+   "photo_no": 37,
+   "article": null,
+   "name": "Венецианская, золото",
+   "category": "plaster",
+   "gloss": true,
+   "price_sheet": null,
+   "file": "textures/t37.jpg"
+  },
+  {
+   "id": "t38",
+   "photo_no": 38,
+   "article": null,
+   "name": "Светлый текстиль",
+   "category": "fabric",
+   "gloss": false,
+   "price_sheet": null,
+   "file": "textures/t38.jpg"
+  },
+  {
+   "id": "t39",
+   "photo_no": 39,
+   "article": null,
+   "name": "Орех американский",
+   "category": "wood",
+   "gloss": false,
+   "price_sheet": null,
+   "file": "textures/t39.jpg"
+  },
+  {
+   "id": "t40",
+   "photo_no": 40,
+   "article": null,
+   "name": "Дуб натуральный",
+   "category": "wood",
+   "gloss": false,
+   "price_sheet": null,
+   "file": "textures/t40.jpg"
+  },
+  {
+   "id": "t41",
+   "photo_no": 41,
+   "article": null,
+   "name": "Орех классический",
+   "category": "wood",
+   "gloss": false,
+   "price_sheet": null,
+   "file": "textures/t41.jpg"
+  },
+  {
+   "id": "t42",
+   "photo_no": 42,
+   "article": null,
+   "name": "Кремовый перламутр",
+   "category": "plain",
+   "gloss": true,
+   "price_sheet": null,
+   "file": "textures/t42.jpg"
+  },
+  {
+   "id": "t43",
+   "photo_no": 43,
+   "article": null,
+   "name": "Дуб тёмный",
+   "category": "wood",
+   "gloss": false,
+   "price_sheet": null,
+   "file": "textures/t43.jpg"
+  },
+  {
+   "id": "t44",
+   "photo_no": 44,
+   "article": null,
+   "name": "Дуб копчёный",
+   "category": "wood",
+   "gloss": false,
+   "price_sheet": null,
+   "file": "textures/t44.jpg"
+  }
+ ],
+ "rooms": [
+  {
+   "id": "bedroom",
+   "name": "Спальня",
+   "file": "rooms/bedroom.jpg",
+   "zones": [
+    {
+     "q": [
+      [
+       0.2775,
+       0.143
+      ],
+      [
+       0.7475,
+       0.143
+      ],
+      [
+       0.7475,
+       0.516
+      ],
+      [
+       0.2775,
+       0.516
+      ]
+     ],
+     "wm": 2.4,
+     "hm": 2.0,
+     "tex": "t01"
+    }
+   ]
+  },
+  {
+   "id": "living",
+   "name": "Гостиная",
+   "file": "rooms/living.jpg",
+   "zones": [
+    {
+     "q": [
+      [
+       0.41,
+       0.107
+      ],
+      [
+       0.87,
+       0.055
+      ],
+      [
+       0.87,
+       0.53
+      ],
+      [
+       0.41,
+       0.53
+      ]
+     ],
+     "wm": 2.8,
+     "hm": 2.6,
+     "tex": "t26"
+    }
+   ]
+  },
+  {
+   "id": "dining",
+   "name": "Столовая",
+   "file": "rooms/dining.jpg",
+   "zones": [
+    {
+     "q": [
+      [
+       0.145,
+       0.125
+      ],
+      [
+       0.42,
+       0.125
+      ],
+      [
+       0.42,
+       0.62
+      ],
+      [
+       0.145,
+       0.62
+      ]
+     ],
+     "wm": 1.6,
+     "hm": 2.6,
+     "tex": "t32"
+    }
+   ]
+  }
+ ]
+}
