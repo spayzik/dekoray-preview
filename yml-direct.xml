@@ -1,220 +1,220 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-01 14:24"><shop>
-<name>ДЕКОРАЙ</name><url>https://xn--80ahdrdyo.xn--p1ai/</url>
+<yml_catalog date="2026-12-01 14:48"><shop>
+<name>ДЕКОРАЙ</name><url>https://spayzik.github.io/dekoray-preview/</url>
 <currencies><currency id="RUR" rate="1"/></currencies><categories><category id="1">Дерево</category><category id="2">Ткань</category><category id="3">Кожа</category><category id="4">Металл</category><category id="5">Бамбук под камень</category><category id="6">Софт-тач</category><category id="7">Гибкий камень</category><category id="8">Штукатурка</category></categories>
 <offers><offer id="91048ccac0869c1afd00" available="false">
-    <name>Ясень песочный</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/derevo/yasen-pesochnyy-c807601-36/</url>
+    <name>Ясень песочный</name><url>https://spayzik.github.io/dekoray-preview/catalog/derevo/yasen-pesochnyy-c807601-36/</url>
     <price>7000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/pdf2026-p06-r1c2/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
+    <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/pdf2026-p06-r1c2/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
     <vendorCode>C807601-36</vendorCode>
   </offer>
 <offer id="9b3de29d15503662551c" available="false">
-    <name>A9009</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/derevo/a9009/</url>
+    <name>A9009</name><url>https://spayzik.github.io/dekoray-preview/catalog/derevo/a9009/</url>
     <price>8000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/pdf2026-p07-r1c1/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
+    <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/pdf2026-p07-r1c1/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
     <vendorCode>A9009</vendorCode>
   </offer>
 <offer id="aba6ad28159fe6530c6b" available="false">
-    <name>A9014</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/derevo/a9014/</url>
+    <name>A9014</name><url>https://spayzik.github.io/dekoray-preview/catalog/derevo/a9014/</url>
     <price>8000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/pdf2026-p07-r1c3/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
+    <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/pdf2026-p07-r1c3/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
     <vendorCode>A9014</vendorCode>
   </offer>
 <offer id="bc7e4b6a30a1650476c9" available="false">
-    <name>8326-S</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/derevo/8326-s/</url>
+    <name>8326-S</name><url>https://spayzik.github.io/dekoray-preview/catalog/derevo/8326-s/</url>
     <price>8000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/pdf2026-p07-r2c1/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
+    <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/pdf2026-p07-r2c1/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
     <vendorCode>8326-S</vendorCode>
   </offer>
 <offer id="3ebe21b191b33fbd9143" available="false">
-    <name>8313-S</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/derevo/8313-s/</url>
+    <name>8313-S</name><url>https://spayzik.github.io/dekoray-preview/catalog/derevo/8313-s/</url>
     <price>8000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/pdf2026-p07-r2c2/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
+    <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/pdf2026-p07-r2c2/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
     <vendorCode>8313-S</vendorCode>
   </offer>
 <offer id="bd8205dc3dd4bf74e409" available="false">
-    <name>8139-P</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/tkan/8139-p/</url>
+    <name>8139-P</name><url>https://spayzik.github.io/dekoray-preview/catalog/tkan/8139-p/</url>
     <price>8000</price><currencyId>RUR</currencyId><categoryId>2</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/pdf2026-p10-r1c1/sample-2026-11.webp</picture><description>Декоративная панель с тканевой фактурой для интерьерного оформления.</description>
+    <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/pdf2026-p10-r1c1/sample-2026-11.webp</picture><description>Декоративная панель с тканевой фактурой для интерьерного оформления.</description>
     <vendorCode>8139-P</vendorCode>
   </offer>
 <offer id="1e22c27361768c3cb9dc" available="false">
-    <name>8141-P</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/tkan/8141-p/</url>
+    <name>8141-P</name><url>https://spayzik.github.io/dekoray-preview/catalog/tkan/8141-p/</url>
     <price>8000</price><currencyId>RUR</currencyId><categoryId>2</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/pdf2026-p10-r1c2/sample-2026-11.webp</picture><description>Декоративная панель с тканевой фактурой для интерьерного оформления.</description>
+    <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/pdf2026-p10-r1c2/sample-2026-11.webp</picture><description>Декоративная панель с тканевой фактурой для интерьерного оформления.</description>
     <vendorCode>8141-P</vendorCode>
   </offer>
 <offer id="3dba07d484e58be4d6d7" available="false">
-    <name>A9003</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/tkan/a9003/</url>
+    <name>A9003</name><url>https://spayzik.github.io/dekoray-preview/catalog/tkan/a9003/</url>
     <price>8000</price><currencyId>RUR</currencyId><categoryId>2</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/pdf2026-p10-r2c2/sample-2026-11.webp</picture><description>Декоративная панель с тканевой фактурой для интерьерного оформления.</description>
+    <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/pdf2026-p10-r2c2/sample-2026-11.webp</picture><description>Декоративная панель с тканевой фактурой для интерьерного оформления.</description>
     <vendorCode>A9003</vendorCode>
   </offer>
 <offer id="485418e2d6ac5db5101a" available="false">
-    <name>8111-P</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/tkan/8111-p/</url>
+    <name>8111-P</name><url>https://spayzik.github.io/dekoray-preview/catalog/tkan/8111-p/</url>
     <price>8000</price><currencyId>RUR</currencyId><categoryId>2</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/pdf2026-p11-r1c1/sample-2026-11.webp</picture><description>Декоративная панель с тканевой фактурой для интерьерного оформления.</description>
+    <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/pdf2026-p11-r1c1/sample-2026-11.webp</picture><description>Декоративная панель с тканевой фактурой для интерьерного оформления.</description>
     <vendorCode>8111-P</vendorCode>
   </offer>
 <offer id="aea84fcd36c145400970" available="false">
-    <name>8021-P</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/kozha/8021-p/</url>
+    <name>8021-P</name><url>https://spayzik.github.io/dekoray-preview/catalog/kozha/8021-p/</url>
     <price>8000</price><currencyId>RUR</currencyId><categoryId>3</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/pdf2026-p11-r1c2/sample-2026-11.webp</picture><description>Декоративная стеновая панель. Фактура: Белая кожа.</description>
+    <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/pdf2026-p11-r1c2/sample-2026-11.webp</picture><description>Декоративная стеновая панель. Фактура: Белая кожа.</description>
     <vendorCode>8021-P</vendorCode>
   </offer>
 <offer id="aab9af78c437b7f7650a" available="false">
-    <name>A9005</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/tkan/a9005/</url>
+    <name>A9005</name><url>https://spayzik.github.io/dekoray-preview/catalog/tkan/a9005/</url>
     <price>8000</price><currencyId>RUR</currencyId><categoryId>2</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/pdf2026-p11-r2c1/sample-2026-11.webp</picture><description>Декоративная панель с тканевой фактурой для интерьерного оформления.</description>
+    <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/pdf2026-p11-r2c1/sample-2026-11.webp</picture><description>Декоративная панель с тканевой фактурой для интерьерного оформления.</description>
     <vendorCode>A9005</vendorCode>
   </offer>
 <offer id="386a9b62145520a790c0" available="false">
-    <name>8418-P</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/bambuk-pod-kamen/8418-p/</url>
+    <name>8418-P</name><url>https://spayzik.github.io/dekoray-preview/catalog/bambuk-pod-kamen/8418-p/</url>
     <price>8000</price><currencyId>RUR</currencyId><categoryId>5</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/pdf2026-p15-r1c2/sample-2026-11.webp</picture><description>Стеновая панель с фактурой камня для декоративной отделки интерьера.</description>
+    <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/pdf2026-p15-r1c2/sample-2026-11.webp</picture><description>Стеновая панель с фактурой камня для декоративной отделки интерьера.</description>
     <vendorCode>8418-P</vendorCode>
   </offer>
 <offer id="b18f294f0272e132f5f6" available="false">
-    <name>Карамель</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/soft-tach/karamel-6011-2/</url>
+    <name>Карамель</name><url>https://spayzik.github.io/dekoray-preview/catalog/soft-tach/karamel-6011-2/</url>
     <price>7000</price><currencyId>RUR</currencyId><categoryId>6</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/pdf2026-p17-r1c2/sample-2026-11.webp</picture><description>Декоративная панель коллекции «Софт-тач» для интерьерного оформления.</description>
+    <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/pdf2026-p17-r1c2/sample-2026-11.webp</picture><description>Декоративная панель коллекции «Софт-тач» для интерьерного оформления.</description>
     <vendorCode>6011-2</vendorCode>
   </offer>
 <offer id="18ee710811a3e4e56b59" available="false">
-    <name>YSY26107</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/gibkiy-kamen/ysy26107/</url>
+    <name>YSY26107</name><url>https://spayzik.github.io/dekoray-preview/catalog/gibkiy-kamen/ysy26107/</url>
     <price>9000</price><currencyId>RUR</currencyId><categoryId>7</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/pdf2026-p19-r1c1/sample-2026-11.webp</picture><description>Гибкий камень с выразительной фактурой для декоративных интерьерных решений.</description>
+    <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/pdf2026-p19-r1c1/sample-2026-11.webp</picture><description>Гибкий камень с выразительной фактурой для декоративных интерьерных решений.</description>
     <vendorCode>YSY26107</vendorCode>
   </offer>
 <offer id="013db2fd0ede36b6e137" available="false">
-    <name>8302-S</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/soft-tach/8302-s/</url>
+    <name>8302-S</name><url>https://spayzik.github.io/dekoray-preview/catalog/soft-tach/8302-s/</url>
     <price>8000</price><currencyId>RUR</currencyId><categoryId>6</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-013db2fd0ede36b6e137/sample-2026-11.webp</picture><description>Декоративная панель коллекции «Софт-тач» для интерьерного оформления.</description>
+    <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/catalog-013db2fd0ede36b6e137/sample-2026-11.webp</picture><description>Декоративная панель коллекции «Софт-тач» для интерьерного оформления.</description>
     <vendorCode>8302-S</vendorCode>
   </offer>
 <offer id="832a850676945923ea0f" available="false">
-    <name>Светлая кожаная фактура</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/kozha/svetlaya-kozhanaya-faktura-8413-s/</url>
+    <name>Светлая кожаная фактура</name><url>https://spayzik.github.io/dekoray-preview/catalog/kozha/svetlaya-kozhanaya-faktura-8413-s/</url>
     <price>8000</price><currencyId>RUR</currencyId><categoryId>3</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-832a850676945923ea0f/sample-2026-11.webp</picture><description>Декоративная стеновая панель. Фактура: Светлая кожаная фактура.</description>
+    <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/catalog-832a850676945923ea0f/sample-2026-11.webp</picture><description>Декоративная стеновая панель. Фактура: Светлая кожаная фактура.</description>
     <vendorCode>8413-S</vendorCode>
   </offer>
 <offer id="ad9fce57602f580dd37a" available="false">
-    <name>Водная рябь</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/metall/vodnaya-ryab-jspj4080/</url>
+    <name>Водная рябь</name><url>https://spayzik.github.io/dekoray-preview/catalog/metall/vodnaya-ryab-jspj4080/</url>
     <price>8000</price><currencyId>RUR</currencyId><categoryId>4</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-ad9fce57602f580dd37a/sample-2026-11.webp</picture><description>Декоративная стеновая панель. Фактура: Водная рябь.</description>
+    <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/catalog-ad9fce57602f580dd37a/sample-2026-11.webp</picture><description>Декоративная стеновая панель. Фактура: Водная рябь.</description>
     <vendorCode>JSPJ4080</vendorCode>
   </offer>
 <offer id="87f5cc2fdfbb5fad3051" available="false">
-    <name>SY26125</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/gibkiy-kamen/sy26125/</url>
+    <name>SY26125</name><url>https://spayzik.github.io/dekoray-preview/catalog/gibkiy-kamen/sy26125/</url>
     <price>9000</price><currencyId>RUR</currencyId><categoryId>7</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-87f5cc2fdfbb5fad3051/sample-2026-11.webp</picture><description>Гибкий камень с выразительной фактурой для декоративных интерьерных решений.</description>
+    <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/catalog-87f5cc2fdfbb5fad3051/sample-2026-11.webp</picture><description>Гибкий камень с выразительной фактурой для декоративных интерьерных решений.</description>
     <vendorCode>SY26125</vendorCode>
   </offer>
 <offer id="73c5fb12bb0b75de0192" available="false">
-    <name>SY26120</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/gibkiy-kamen/sy26120/</url>
+    <name>SY26120</name><url>https://spayzik.github.io/dekoray-preview/catalog/gibkiy-kamen/sy26120/</url>
     <price>9000</price><currencyId>RUR</currencyId><categoryId>7</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-73c5fb12bb0b75de0192/sample-2026-11.webp</picture><description>Гибкий камень с выразительной фактурой для декоративных интерьерных решений.</description>
+    <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/catalog-73c5fb12bb0b75de0192/sample-2026-11.webp</picture><description>Гибкий камень с выразительной фактурой для декоративных интерьерных решений.</description>
     <vendorCode>SY26120</vendorCode>
   </offer>
 <offer id="f0260aaa6cd22eb52e56" available="false">
-    <name>Серое дерево</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/derevo/seroe-derevo/</url>
+    <name>Серое дерево</name><url>https://spayzik.github.io/dekoray-preview/catalog/derevo/seroe-derevo/</url>
     <price>7000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-f0260aaa6cd22eb52e56/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
+    <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/catalog-f0260aaa6cd22eb52e56/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
 
   </offer>
 <offer id="701d83d34f25cc144238" available="false">
-    <name>001-А235</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/shtukaturka/001-a235/</url>
+    <name>001-А235</name><url>https://spayzik.github.io/dekoray-preview/catalog/shtukaturka/001-a235/</url>
     <price>7000</price><currencyId>RUR</currencyId><categoryId>8</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-701d83d34f25cc144238/sample-2026-11.webp</picture><description>Декоративная панель с фактурой штукатурки для интерьерного оформления.</description>
+    <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/catalog-701d83d34f25cc144238/sample-2026-11.webp</picture><description>Декоративная панель с фактурой штукатурки для интерьерного оформления.</description>
     <vendorCode>001-А235</vendorCode>
   </offer>
 <offer id="86867282c7e543cb29b9" available="false">
-    <name>JGFG-022</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/soft-tach/jgfg-022/</url>
+    <name>JGFG-022</name><url>https://spayzik.github.io/dekoray-preview/catalog/soft-tach/jgfg-022/</url>
     <price>7000</price><currencyId>RUR</currencyId><categoryId>6</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-86867282c7e543cb29b9/sample-2026-11.webp</picture><description>Декоративная панель коллекции «Софт-тач» для интерьерного оформления.</description>
+    <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/catalog-86867282c7e543cb29b9/sample-2026-11.webp</picture><description>Декоративная панель коллекции «Софт-тач» для интерьерного оформления.</description>
     <vendorCode>JGFG-022</vendorCode>
   </offer>
 <offer id="95b1c64f888ce4d78bb3" available="false">
-    <name>002-А235</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/shtukaturka/002-a235/</url>
+    <name>002-А235</name><url>https://spayzik.github.io/dekoray-preview/catalog/shtukaturka/002-a235/</url>
     <price>7000</price><currencyId>RUR</currencyId><categoryId>8</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-95b1c64f888ce4d78bb3/sample-2026-11.webp</picture><description>Декоративная панель с фактурой штукатурки для интерьерного оформления.</description>
+    <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/catalog-95b1c64f888ce4d78bb3/sample-2026-11.webp</picture><description>Декоративная панель с фактурой штукатурки для интерьерного оформления.</description>
     <vendorCode>002-А235</vendorCode>
   </offer>
 <offer id="55d1c0abea24d894bc2a" available="false">
-    <name>8175-12Y72</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/derevo/8175-12y72/</url>
+    <name>8175-12Y72</name><url>https://spayzik.github.io/dekoray-preview/catalog/derevo/8175-12y72/</url>
     <price>7000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-55d1c0abea24d894bc2a/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
+    <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/catalog-55d1c0abea24d894bc2a/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
     <vendorCode>8175-12Y72</vendorCode>
   </offer>
 <offer id="466f43cfe30ecf97139b" available="false">
-    <name>666-04</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/derevo/666-04/</url>
+    <name>666-04</name><url>https://spayzik.github.io/dekoray-preview/catalog/derevo/666-04/</url>
     <price>7000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-466f43cfe30ecf97139b/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
+    <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/catalog-466f43cfe30ecf97139b/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
     <vendorCode>666-04</vendorCode>
   </offer>
 <offer id="96bfce63ecba91e5c418" available="false">
-    <name>8163-11Y72</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/derevo/8163-11y72/</url>
+    <name>8163-11Y72</name><url>https://spayzik.github.io/dekoray-preview/catalog/derevo/8163-11y72/</url>
     <price>7000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-96bfce63ecba91e5c418/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
+    <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/catalog-96bfce63ecba91e5c418/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
     <vendorCode>8163-11Y72</vendorCode>
   </offer>
 <offer id="4a38b7980fe27d51b20e" available="false">
-    <name>CFGM010</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/derevo/cfgm010/</url>
+    <name>CFGM010</name><url>https://spayzik.github.io/dekoray-preview/catalog/derevo/cfgm010/</url>
     <price>7000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-4a38b7980fe27d51b20e/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
+    <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/catalog-4a38b7980fe27d51b20e/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
     <vendorCode>CFGM010</vendorCode>
   </offer>
 <offer id="63ddf98fa1cd8389458a" available="false">
-    <name>2311-309</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/derevo/2311-309/</url>
+    <name>2311-309</name><url>https://spayzik.github.io/dekoray-preview/catalog/derevo/2311-309/</url>
     <price>7000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-63ddf98fa1cd8389458a/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
+    <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/catalog-63ddf98fa1cd8389458a/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
     <vendorCode>2311-309</vendorCode>
   </offer>
 <offer id="60b6a0adc8e630b6e6ba" available="false">
-    <name>2309-309</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/derevo/2309-309/</url>
+    <name>2309-309</name><url>https://spayzik.github.io/dekoray-preview/catalog/derevo/2309-309/</url>
     <price>7000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-60b6a0adc8e630b6e6ba/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
+    <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/catalog-60b6a0adc8e630b6e6ba/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
     <vendorCode>2309-309</vendorCode>
   </offer>
 <offer id="97d6f493f1c51ce958b4" available="false">
-    <name>62505</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/shtukaturka/62505/</url>
+    <name>62505</name><url>https://spayzik.github.io/dekoray-preview/catalog/shtukaturka/62505/</url>
     <price>7000</price><currencyId>RUR</currencyId><categoryId>8</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-97d6f493f1c51ce958b4/sample-2026-11.webp</picture><description>Декоративная панель с фактурой штукатурки для интерьерного оформления.</description>
+    <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/catalog-97d6f493f1c51ce958b4/sample-2026-11.webp</picture><description>Декоративная панель с фактурой штукатурки для интерьерного оформления.</description>
     <vendorCode>62505</vendorCode>
   </offer>
 <offer id="517f7be2b0eb24bceb45" available="false">
-    <name>686-12</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/soft-tach/686-12/</url>
+    <name>686-12</name><url>https://spayzik.github.io/dekoray-preview/catalog/soft-tach/686-12/</url>
     <price>7000</price><currencyId>RUR</currencyId><categoryId>6</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-517f7be2b0eb24bceb45/sample-2026-11.webp</picture><description>Декоративная панель коллекции «Софт-тач» для интерьерного оформления.</description>
+    <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/catalog-517f7be2b0eb24bceb45/sample-2026-11.webp</picture><description>Декоративная панель коллекции «Софт-тач» для интерьерного оформления.</description>
     <vendorCode>686-12</vendorCode>
   </offer>
 <offer id="14e12e17e9a979fd7343" available="false">
-    <name>8892-5</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/derevo/8892-5/</url>
+    <name>8892-5</name><url>https://spayzik.github.io/dekoray-preview/catalog/derevo/8892-5/</url>
     <price>7000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-14e12e17e9a979fd7343/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
+    <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/catalog-14e12e17e9a979fd7343/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
     <vendorCode>8892-5</vendorCode>
   </offer>
 <offer id="d2f03429a5e9b891a74e" available="false">
-    <name>8891-5</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/derevo/8891-5/</url>
+    <name>8891-5</name><url>https://spayzik.github.io/dekoray-preview/catalog/derevo/8891-5/</url>
     <price>7000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-d2f03429a5e9b891a74e/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
+    <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/catalog-d2f03429a5e9b891a74e/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
     <vendorCode>8891-5</vendorCode>
   </offer>
 <offer id="cdca41779c6d091d0ac9" available="false">
-    <name>962-1</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/tkan/962-1/</url>
+    <name>962-1</name><url>https://spayzik.github.io/dekoray-preview/catalog/tkan/962-1/</url>
     <price>7000</price><currencyId>RUR</currencyId><categoryId>2</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-cdca41779c6d091d0ac9/sample-2026-11.webp</picture><description>Декоративная панель с тканевой фактурой для интерьерного оформления.</description>
+    <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/catalog-cdca41779c6d091d0ac9/sample-2026-11.webp</picture><description>Декоративная панель с тканевой фактурой для интерьерного оформления.</description>
     <vendorCode>962-1</vendorCode>
   </offer>
 <offer id="42133dabe726c5db1d9d" available="false">
-    <name>8309-W</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/tkan/8309-w/</url>
+    <name>8309-W</name><url>https://spayzik.github.io/dekoray-preview/catalog/tkan/8309-w/</url>
     <price>7000</price><currencyId>RUR</currencyId><categoryId>2</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-42133dabe726c5db1d9d/sample-2026-11.webp</picture><description>Декоративная панель с тканевой фактурой для интерьерного оформления.</description>
+    <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/catalog-42133dabe726c5db1d9d/sample-2026-11.webp</picture><description>Декоративная панель с тканевой фактурой для интерьерного оформления.</description>
     <vendorCode>8309-W</vendorCode>
   </offer>
 <offer id="bbdb5f1af6fc2b9d2b7c" available="false">
-    <name>SY26123</name><url>https://xn--80ahdrdyo.xn--p1ai/catalog/gibkiy-kamen/sy26123/</url>
+    <name>SY26123</name><url>https://spayzik.github.io/dekoray-preview/catalog/gibkiy-kamen/sy26123/</url>
     <price>9000</price><currencyId>RUR</currencyId><categoryId>7</categoryId>
-    <picture>https://xn--80ahdrdyo.xn--p1ai/catalog/approved/catalog-bbdb5f1af6fc2b9d2b7c/sample-2026-11.webp</picture><description>Гибкий камень с выразительной фактурой для декоративных интерьерных решений.</description>
+    <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/catalog-bbdb5f1af6fc2b9d2b7c/sample-2026-11.webp</picture><description>Гибкий камень с выразительной фактурой для декоративных интерьерных решений.</description>
     <vendorCode>SY26123</vendorCode>
   </offer></offers></shop></yml_catalog>
