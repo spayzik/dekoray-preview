@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-01 18:40"><shop>
+<yml_catalog date="2026-12-01 22:47"><shop>
 <name>ДЕКОРАЙ</name><url>https://spayzik.github.io/dekoray-preview/</url>
 <currencies><currency id="RUR" rate="1"/></currencies><categories><category id="1">Дерево</category><category id="2">Ткань</category><category id="3">Кожа</category><category id="4">Металл</category><category id="5">Бамбук под камень</category><category id="6">Софт-тач</category><category id="7">Гибкий камень</category><category id="8">Штукатурка</category><category id="9">Декоративные рейки</category><category id="10">Профиль и комплектующие</category></categories>
 <offers><offer id="91048ccac0869c1afd00" available="false">
@@ -102,55 +102,55 @@
     <name>Венецианская штукатурка</name><url>https://spayzik.github.io/dekoray-preview/catalog/reyki/venetsianskaya-shtukaturka/</url>
     <price>1500</price><currencyId>RUR</currencyId><categoryId>9</categoryId>
     <picture>https://spayzik.github.io/dekoray-preview/catalog/2026/previews/p23-r2c1.webp</picture><description>Рейка, штукатурка золото</description>
-
+    
   </offer>
 <offer id="ed7e59f5fa805083b808" available="false">
     <name>Н-профиль — бронза</name><url>https://spayzik.github.io/dekoray-preview/catalog/profili/n-profil-bronza/</url>
     <price>600</price><currencyId>RUR</currencyId><categoryId>10</categoryId>
     <picture>https://spayzik.github.io/dekoray-preview/catalog/2026/previews/p25-r1c1.webp</picture><description>Соединительный - бронза</description>
-
+    
   </offer>
 <offer id="7894619ff477e70136a3" available="false">
     <name>Н-профиль — золото</name><url>https://spayzik.github.io/dekoray-preview/catalog/profili/n-profil-zoloto/</url>
     <price>600</price><currencyId>RUR</currencyId><categoryId>10</categoryId>
     <picture>https://spayzik.github.io/dekoray-preview/catalog/2026/previews/p25-r1c2.webp</picture><description>Соединительный - золото</description>
-
+    
   </offer>
 <offer id="87c4bca3268717892ee1" available="false">
     <name>Н-профиль — серебро</name><url>https://spayzik.github.io/dekoray-preview/catalog/profili/n-profil-serebro/</url>
     <price>600</price><currencyId>RUR</currencyId><categoryId>10</categoryId>
     <picture>https://spayzik.github.io/dekoray-preview/catalog/2026/previews/p25-r2c1.webp</picture><description>Соединительный - серебро</description>
-
+    
   </offer>
 <offer id="3b920768a335a1ccd385" available="false">
     <name>Н-профиль — шампань</name><url>https://spayzik.github.io/dekoray-preview/catalog/profili/n-profil-shampan/</url>
     <price>600</price><currencyId>RUR</currencyId><categoryId>10</categoryId>
     <picture>https://spayzik.github.io/dekoray-preview/catalog/2026/previews/p25-r2c2.webp</picture><description>Соединительный - шампань</description>
-
+    
   </offer>
 <offer id="74ebc43fd1cab426c9ea" available="false">
     <name>Н-профиль — чёрный</name><url>https://spayzik.github.io/dekoray-preview/catalog/profili/n-profil-chyornyy/</url>
     <price>600</price><currencyId>RUR</currencyId><categoryId>10</categoryId>
     <picture>https://spayzik.github.io/dekoray-preview/catalog/2026/previews/p26-r1c1.webp</picture><description>Соединительный - чёрный</description>
-
+    
   </offer>
 <offer id="4352ea3e884be9ac62c5" available="false">
     <name>Угол внутренний</name><url>https://spayzik.github.io/dekoray-preview/catalog/profili/ugol-vnutrenniy/</url>
     <price>600</price><currencyId>RUR</currencyId><categoryId>10</categoryId>
     <picture>https://spayzik.github.io/dekoray-preview/catalog/2026/previews/p26-r1c2.webp</picture><description>Профиль из алюминия для декоративного оформления панелей.</description>
-
+    
   </offer>
 <offer id="eb0183550614906bf446" available="false">
     <name>Угол наружный</name><url>https://spayzik.github.io/dekoray-preview/catalog/profili/ugol-naruzhnyy/</url>
     <price>600</price><currencyId>RUR</currencyId><categoryId>10</categoryId>
     <picture>https://spayzik.github.io/dekoray-preview/catalog/2026/previews/p26-r2c1.webp</picture><description>Профиль из алюминия для декоративного оформления панелей.</description>
-
+    
   </offer>
 <offer id="06d36c3ebfcc4a15f959" available="false">
     <name>П-профиль</name><url>https://spayzik.github.io/dekoray-preview/catalog/profili/p-profil/</url>
     <price>600</price><currencyId>RUR</currencyId><categoryId>10</categoryId>
     <picture>https://spayzik.github.io/dekoray-preview/catalog/2026/previews/p26-r2c2.webp</picture><description>Профиль из алюминия для декоративного оформления панелей.</description>
-
+    
   </offer>
 <offer id="013db2fd0ede36b6e137" available="false">
     <name>8302-S</name><url>https://spayzik.github.io/dekoray-preview/catalog/soft-touch/8302-s/</url>
@@ -186,7 +186,7 @@
     <name>Серое дерево</name><url>https://spayzik.github.io/dekoray-preview/catalog/derevo/seroe-derevo/</url>
     <price>7000</price><currencyId>RUR</currencyId><categoryId>1</categoryId>
     <picture>https://spayzik.github.io/dekoray-preview/catalog/approved/catalog-f0260aaa6cd22eb52e56/sample-2026-11.webp</picture><description>Стеновая панель с древесной фактурой для акцентной отделки интерьера.</description>
-
+    
   </offer>
 <offer id="701d83d34f25cc144238" available="false">
     <name>001-А235</name><url>https://spayzik.github.io/dekoray-preview/catalog/shtukaturka/001-a235/</url>
