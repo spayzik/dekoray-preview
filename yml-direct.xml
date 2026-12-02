@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-02 11:37"><shop>
+<yml_catalog date="2026-12-02 11:47"><shop>
 <name>ДЕКОРАЙ</name><url>https://spayzik.github.io/dekoray-preview/</url>
 <currencies><currency id="RUR" rate="1"/></currencies><categories><category id="1">Дерево</category><category id="2">Ткань</category><category id="3">Кожа</category><category id="4">Металл</category><category id="5">Бамбук под камень</category><category id="6">Софт-тач</category><category id="7">Гибкий камень</category><category id="8">Штукатурка</category><category id="9">Декоративные рейки</category><category id="10">Профиль и комплектующие</category></categories>
 <offers><offer id="91048ccac0869c1afd00" available="false">
